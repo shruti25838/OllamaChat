@@ -350,10 +350,14 @@
         const data = await response.json();
         loadingMessageDiv.querySelector('.message-content').textContent = data.response;
         loadingMessageDiv.classList.remove('loading');
+      } catch (error) {
         loadingMessageDiv.querySelector('.message-content').textContent = 'Error: Failed to connect to Ollama.';
+        console.error(error);
       }
+    }
 
     function newChat() {
+      messagesWrapper.innerHTML = `
         <div class="welcome-screen">
           <div class="welcome-icon"></div>
           <h1 class="welcome-title">Welcome back</h1>
