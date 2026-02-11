@@ -1,92 +1,38 @@
-🧠 OfflineGPT – A ChatGPT-Style Interface for Everyone
+# OllamaChat
 
-Experience the power of ChatGPT, but fully offline.
-OfflineGPT is a sleek, ChatGPT-inspired web interface built on top of Ollama, giving you the same conversational experience you love — but running entirely on your computer.
+OllamaChat is a professional, private, and local web interface for interacting with Ollama models. It provides a familiar chat experience while ensuring that all your data remains on your local machine.
 
-No cloud. No subscriptions. No data leaks.
-Just a fast, private, and useful AI assistant for developers, students, and everyday users alike.
+## Overview
 
-✨ Features
+OllamaChat is designed for developers, researchers, and privacy-conscious users who want to leverage the power of large language models without relying on cloud services. By connecting directly to a local Ollama instance, it offers a fast and secure environment for AI-assisted work.
 
-💬 ChatGPT-Style Interface
-Familiar, modern chat UI with smooth interactions.
+## Key Features
 
-🔒 100% Offline & Private
-Powered by Ollama, all prompts and responses stay on your device.
+- Local Execution: All processing happens on your device through Ollama.
+- Private by Design: No data is sent to external servers or cloud providers.
+- Dynamic Model Selection: Switch between different Ollama models such as Gemma, Llama, and Code Llama.
+- Responsive Interface: A modern, clean UI with support for dark and light modes.
+- Code Support: Syntax highlighting for code blocks and one-click copy functionality.
+- Persistence: Export and save chat histories as text files.
 
-🌗 Light & Dark Modes
-Switch themes instantly with a toggle for day or night productivity.
+## Technology Stack
 
-⚡ Smooth Chat Controls
+- Frontend: HTML5, CSS3, Vanilla JavaScript.
+- Backend: Ollama local REST API.
 
-Enter → send message
+## Installation
 
-Shift+Enter → new line
+1. Ensure Ollama is installed and running on your system.
+2. Download or clone this repository.
+3. Open `index.html` in any modern web browser.
 
-👨‍💻 Code-Friendly Responses
+## Usage
 
-Code blocks rendered cleanly with syntax highlighting
+1. Start your Ollama server (usually runs automatically on `http://localhost:11434`).
+2. Select your preferred model from the dropdown menu in OllamaChat.
+3. Type your message in the input field and press Enter.
+4. Use the sidebar to start new conversations or adjust settings.
 
-One-click copy for instant re-use
+## License
 
-💾 Save Chat History
-Export entire conversations as .txt files.
-
-🕒 Message Timestamps
-Track when each interaction happened.
-
-⏳ Typing Indicator
-“Assistant is typing…” animation for a natural feel.
-
-🔄 Dynamic Model Switching
-Switch between Gemma, Code Llama, CodeGemma, and any other Ollama model instantly.
-
-🚀 Tech Stack
-
-Frontend: HTML, CSS, Vanilla JavaScript
-
-Backend: Ollama (local REST API at http://localhost:11434/api/generate)
-
-⚙️ How It Works
-
-Install and run Ollama with your preferred model (e.g., Gemma, Code Llama).
-
-Open index.html in your browser.
-
-Type a message and press Enter.
-
-Your message is sent to Ollama locally and the response is displayed in the UI.
-
-If the response contains code, it appears in a syntax-highlighted block with a 📋 Copy button.
-
-Save your conversations, switch models, or toggle themes at any time.
-
-🌟 Why OfflineGPT?
-
-🔒 Privacy-First → All chats stay local, nothing is sent to the cloud.
-
-⚡ Fast & Responsive → Powered by local models, with no API latency.
-
-🎨 Beautiful & Familiar → Designed to feel like ChatGPT, but running entirely on your machine.
-
-🧩 Flexible → Use any Ollama-supported model — from lightweight assistants to massive LLMs.
-
-🛠️ Future Roadmap
-
-🗂️ Full chat history management in sidebar
-
-📑 Auto-generated titles for conversations
-
-🔍 Search through past chats
-
-📦 Wrap into a desktop app with Electron
-
-🎯 Who Is This For?
-
-Developers who want a local coding assistant
-
-Students & researchers exploring LLMs without subscriptions
-
-Privacy-conscious users who want ChatGPT without the internet
-
-Anyone who loves a clean, modern AI chat experience
+This project is open-source and available for everyone to use and modify.
